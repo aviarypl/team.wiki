@@ -1,0 +1,21 @@
+<big>&#8222;Klawiszologia&#8221; - wszystko o skrótach klawiszowych</big>
+
+W dobie powszechnego korzystania z myszy i temu podobnych urządzeń umiejętność korzystania ze skrótów klawiszowych jest już rzadką sztuką. Nie oznacza to jednak, że zupełnie zanikłą, o czym swiadczy fakt, iż wszystkie porządne programy mają skróty klawiszowe. Strona ta jest poświęcona zasadom ich tworzenia i usystematyzowania, tak aby w przyszłości można było z nich wygodnie korzystać, bez potrzeby uczenia się na pamięć różnych skrótów na potrzeby róznych programów.
+
+Na początek zamieszczam szkic opracowany onegdaj przez Tow. [[Użytkownik:Marcoos|Marcoosa]].
+
+==Przykazania ogólne==
+
+# Nie używać liter z ogonkami (ąćęłńóśżźĄĆĘŁŃÓŚŻŹ)
+# Unikać liter wąskich (wielkie I, małe: i, l, r, t)
+# Unikać liter z częściami poniżej linii bazowej (małe: g, j, y, p)
+# Stosować najczęściej pierwszą literę danego słowa, drugą i dalsze, jeśli nie ma wolnej pierwszej. Ewentualnie: pierwszą literę tematu słowa (np. Wy<u>c</u>zyść, Za<u>k</u>ończ)
+# Zwracać uwagę na techniczne ograniczenia (np. w oknie Preferencje/Opcje)
+# Dla typowych elementów stosować ogólnie przyjęte accesskeys (dlatego m. in. <u>E</u>dycja, Pomo<u>c</u>, Za<u>k</u>ończ)
+# Last but not least: uważać na duplikaty
+
+==Uwagi różne==
+
+Jeśli któraś zasada jest w danym przypadku sprzeczna z inną, kierować się zdrowym rozsądkiem. ;-)
+
+"Unikać" znaczy naprawdę "unikać", a nie "w ogóle nie stosować" - czasami nie ma innego wyjścia…
