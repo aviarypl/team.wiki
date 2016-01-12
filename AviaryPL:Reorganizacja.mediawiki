@@ -1,0 +1,59 @@
+= Reorganizacja 2006 =
+
+== Fakty ==
+
+# Gandalf odchodzi, potrzeba ustalić nowe władze
+# Są osoby faktycznie uczestniczące w projekcie, które z dziwnych przyczyn nie są uważane za członków AvPL. (Hubert Gajewski)
+# Są osoby nie robiące nic, które uważane są za członków AviaryPL
+# Są osoby, o których kierownictwo projektu nie ma pojęcia, czy coś robią...
+# AviaryPL prowadzi w tej chwili jeden projekt komercyjny, ma szanse na inne 
+# Potrzeba przejrzystości struktury AvPL (kto jest w AvPL, kto nie; co dokładnie robi itd.)
+
+== Plan marcoosa ==
+
+'''NIEAKTUALNE''', nowy plan w opracowaniu
+
+Szkic - niekompletny. To tylko zbiór luźnych przemyśleń, możliwe, że w obecnym stanie przypomina ''strumień świadomości''...
+
+'''Proszę przy tym nie majstrować i nie komentować, dopóki nie zostanie ukończone.'''
+
+# Kierownictwo projektu sprawuje triumwirat. Proponowany skład triumwiratu:
+## [[Wikipedysta:Marcoos|Marcoos]] - odpowiedzialny za działanie całego AviaryPL
+## [[Wikipedysta:Staszyna|Staszyna]] - odpowiedzialny m. in. za kontakty z mediami, relacje biznesowe
+## [[Wikipedysta:Wojciech|Wojciech]] - ''ma wątpliwości co do swojej przydatności i zakresu funkcji''
+# Dokładniejszy podział zadań triumwiratu - do ustalenia.
+# Od osób wylistowanych na stronie [[AviaryPL]] wymagane jest jednoznaczne oświadczenie o chęci dalszego uczestnictwa w projekcie. Oświadczenie to powinno zawierać informację o tym, co dokładnie dana osoba chce robić. Dotyczy to również osób wymienionych na tej liście jako osoby o ''nieznanym statusie''. Przynajmniej jednego z nich widzę jako członka AvPL.
+# Koordynatorzy ("owners") poszczególnych projektów lokalizacyjnych (przy założeniu, że wszyscy potwierdzą chęć dalszej pracy w ramach AvPL) - bez żadnej rewolucji:
+## Firefox - [[Wikipedysta:Marcoos|Marcoos]]
+## Thunderbird - Pitreck
+## Sunbird - [[Wikipedysta:Marcoos|Marcoos]] (dopóki mam na to możliwości)
+## Toolkit+XULRunner - wspólnie koordynatorzy Fx i Tb (oraz Sb i Nvu - po włączeniu ich do cvs-l10n; ale: rozważyć, czy gdzie kucharek sześć tam jest co jeść ;-))
+## Nvu - ??? (staszyna tego nie chce kontynuować)
+## Bugzilla - prefiks
+## Camino - heidi
+## SeaMonkey - Adrianer (Adrianer dołącza do AvPL, SMk PL staje się kolejnym projektem AvPL)
+## Mozilla-Europe.org/pl - staszyna
+## Mozilla Developer Center PL ("DevMo PL") - ??? ([[Wikipedysta:Marcoos|Marcoos]] chciał, ale ciągle nie ma na to czasu. Ptak82? Ktoś inny?). Uwaga: projekt MDC PL ma szanse stać się "projektem komercyjnym", zainteresowany jest nim rząd (a przynajmniej zainteresowany był nim rząd SLD)
+# Koordynatorzy decydują, kto z pozostałych osób również pracuje nad danym projektem (zwanych w Mozilla L10n Project "peers"). Tych peers powinno być przynajmniej po jednym do każdego projektu.
+# Koordynator lokalizacji wskazuje spośród "peers" swojego zastępcę, który przejmuje jego obowiązki na czas jego dłuższej nieobecności. W chwili obecnej jest to zupełnie nieformalne, a powinno być jasne i przejrzyste.
+# Do oficjalnych obowiązków kordynatora Camino powinien należeć też QA-review tych elementów Fx, Tb i Toolkitu, które są przeznaczone wyłącznie dla Mac OS X - przynajmniej dopóki jest jedynym "makjuzerem" w zespole.
+# Osoby z kierownictwa wypowiadają się oficjalnie dla prasy, ew. każdorazowo upoważniają do tego innych członków zespołu do zaprezentowania oficjalnego stanowiska AvPL. Tylko takie oświadczenia (kierownictwa lub upoważnionych) są oficjalne, inne wypowiedzi członków zespołu stanowią wyłącznie ich prywatne zdanie.
+# Projekty komercyjne
+## Staszyna zajmuje się negocjacjami z instytucjami takimi jak ministerstwa (dawne MNII, teraz MEiN) i firmami (Novell, Agora, inne...), chyba że zespół realizujący dany projekt zdecyduje inaczej.
+## Projekty komercyjne realizują członkowie AvPL tym zainteresowani, ale w sposób zorganizowany i zdyscyplinowany. Formalnie rzecz biorąc te projekty realizują "niektórzy ludzie z AviaryPL", a nie AvPL - bo AvPL nie ma osobowości prawnej.
+## Część pieniędzy z projektów komercyjnych powinna być przeznaczona na istotne pieniądzożerne cele AviaryPL (np. op łacenie domen). Szczegóły tego przekazywania do ustalenia. (Wyjaśnić, jak to jest z Novellem)
+Należy ustalić/przedyskutować z zainteresowanymi:
+# osobę nowego koordynatora Nvu
+# status obecnych redaktorów MDC PL wobec AviaryPL
+# status MozillaPL.org - jaka relacja z AviaryPL. Obecnie MozillaPL.org pełni funkcję społecznościowego centrum pomocy technicznej.
+# status i dalsze losy projektu ''Gazella''
+# szczegóły projektów komercyjnych, zwłaszcza od strony prawnej (z Novellem będziemy mieć osobne umowy-zlecenia z każdą osobą zaangażowaną w YaST-a; czy takie zasady mają obowiązywać przy innych projektach? Uważam, że na razie tak. Jeśli nie - AviaryPL potrzebowałoby osobowości prawnej i całego prawno-finansowego bałaganu, którego na obecnym etapie wolałbym uniknąć)
+# zdecydować, czy chcemy grupę dyskusyjną/listę dyskusyjną mozilla.dev.l10n.pl (równolegle: dev-l10n-pl at mozilla kropka org). Osobiście uważam, że byłaby nam bardzo przydatna; rozwiązanie z wysyłaniem maili do team at aviary.pl plus cc do kogośtam jeszcze się nie sprawdza.
+
+Ciąg dalszy nastąpi. A może też coś się wytnie z powyższego.
+
+'''Koniec sekcji, której nie powinno się edytować, jeśli nie jest się marcoosem.'''
+
+== Inne propozycje ==
+
+Jakieś inne propozycje?
