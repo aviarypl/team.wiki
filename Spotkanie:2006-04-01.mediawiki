@@ -1,0 +1,54 @@
+Na spotkaniu 1 i 2 kwietnia postanowiono między innymi:
+
+== Bugzilla ==
+
+Zmiany dotyczące bugzilli - bugs.mozillapl.org. Patrz: [[AviaryPL:Reorganizacja Bugzilli|Propozycja reorganizacji Bugzilli]]
+
+
+== <s>DevMo</s> MDC ==
+
+* Zostaną utworzone kategorie na devmo (''Dopracuj'', wstawiane przez <code><nowiki>{{Dopracuj}}</nowiki></code>), dzięki którym łatwo będzie znaleźć strony, które najbardziej porzebują korekty<br>Dostępna jest [http://developer.mozilla.org/pl/docs/Kategoria:Strony_wymagaj%C4%85ce_dopracowania lista tych stron].
+* Koordynatorem zostaje [[Wikipedysta:Ptak82|Ptak82]]
+* Gandalf <s>zaktualizuje <s>strukturę kategorii i</s> taksonomię devmo</s> - zrobione [[Wikipedysta:Ptak82|Ptak82]] 01:00, 14 sie 2006 (CEST)
+* <s>'''Potrzebne sa osoby, które będę monitorować devmo''' (np. przeciw spamomi)</s> - ja Ptaszor sobie sam poradzę - jak na razie [[Wikipedysta:Ptak82|Ptak82]] 01:00, 14 sie 2006 (CEST)
+* '''Potrzebni są korektorzy''' (Wojciech - zagadnienia językowe, ... - sprawy fachowe)
+* W przyszłości prawdopodobnie chcemy wziąć się z WebWatch
+
+=== Potrzeby <s>DevmoPL</s> MDC PL ===
+
+* <s>Utworzenie dodatkowych kategorii, które miałyby służyć osobom tłumaczącym, kat. ''Dopracuj'' się sprawdza, ale za ogólnie traktuje poszczególne artykuły. Proponuję dodać kategorie:</s> 
+** <strike>''Aktualizuj'' - kat. ze stronami, które trzeba zaktualizować,</strike> - dodane [[Wikipedysta:Ptak82|Ptak82]] 11:36, 19 kwi 2006 (CEST)
+** <s>''Przeczytaj'' - kat. ze stronami, które zostały przetłumaczone, lecz potrzebują korekty lingwistycznej,</s>
+* <s>Aktualnie potrzeba tych dwóch dodatkowych kategorii</s> wykonane w połowie (tej drugiej kat. na razie nie trzeba) [[Wikipedysta:Ptak82|Ptak82]] 09:23, 27 kwi 2006 (CEST)
+* <s>Aktualizacji całej struktury kategorii</s>, -> wykonane [[Wikipedysta:Ptak82|Ptak82]] 09:23, 27 kwi 2006 (CEST) 
+* <s>Poprawa stopki, czyli zamiana ''O wikipedii'' na ''O devmo''</s> - zrobione [[Wikipedysta:Ptak82|Ptak82]] 01:00, 14 sie 2006 (CEST)
+* Opracowanie pomocy dla osób tłumaczących - ''Jak się przyłączyć''
+
+* Iż nie chce mi się przelogowywać pomiędzy wiki to a devmo więcej o akyualizacji struktury kategorii i taksonomii devmoPL w [http://developer.mozilla.org/pl/docs/Brudnopis_ptaszora brudnopisie ptaszora] 
+
+=== Ochotnicy do pomocy ===
+* Niech się dopiszą ochotnicy, którzy pomogą mi w synchronizacji z wersja angielską lub trochę posprawdzają treść już przetłumaczonych artykułów. A więc kto chętny?
+* '''Znalezienie kilku osób do tłumaczenia artów''' - poprzez jakąś informację gdzieś (<s>z Gandalfem ustaliłem, że tym zajmiemy się po aktualizacji kategorii</s> - zrobione [[Wikipedysta:Ptak82|Ptak82]] 01:01, 14 sie 2006 (CEST))
+* To jest nadal najważniejszy problem MDC PL - brak ludzi :( [[Wikipedysta:Ptak82|Ptak82]] 01:00, 14 sie 2006 (CEST)
+
+== Nowe słowniki ==
+
+Wobec faktu totalnej krytyki słowników obecnie używanych w programach Thunderbird i Kurier (oraz OpenOffice) podjęto decyzję, że aviary.pl rozpocznie prace nad nowym słownikiem na bazie hunspell ([http://http://hunspell.sourceforge.net sourceforge], [http://http://en.wikipedia.org/wiki/Hunspell Wikipedia]). W tej chwili zaczynamy prace przygotowawcze, polegające na:
+* zasięgnięciu informacji na ten temat od zagranicznych zespołów, które już pracują nad takimi słownikami,
+* przygotowaniu narzędzi do pracy,
+* nawiązaniu współpracy z innymi, potencjalnie zainteresowanymi zespołami (np. OpenOffice.org).
+Dalszym etapem będzie bezpośrednia praca nad słownikami.
+
+Za część techniczną odpowiedzialny jest Pitreck, prace nad słownikiem ''sensu stricto'' będzie koordynował Wojciech.
+
+
+== Projekt Gazella ==
+
+Wychodząc naprzeciw platonicznemu uczuciu ze strony "Gazety", postanowiono sfinalizować ten projekt. Do tej zaszczytnej funkcji na ochotnika został wybrany Marcoos. Należy jednak podkreślić, że szereg Kolegów zadeklarowało Mu daleko idącą pomoc, na co wszyscy liczymy. Nie trzeba chyba uzasadniać, dlaczego projekt ten jest niewykle ważny dla aviary.pl.
+* Marcoos dostal wszystkie potrzebne materialy do Gazelli. --83.6.246.51 15:57, 15 maj 2006 (CEST)
+
+== Zdjęcia ==
+* [http://www.flickr.com/photos/annabialkowska/sets/72057594111623303/ 1]
+* [http://flickr.com/photos/tags/april2006aviaryplmeetingincracow/ 2]
+
+[[Kategoria:Spotkanie]]
