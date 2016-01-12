@@ -1,0 +1,19 @@
+== Data spotkania ==
+* 6 lutego 2012
+* Sprawdzimy jak idzie: 20 lutego 2012
+
+== Plany ==
+=== Priorytet 1 (najważniejsze) ===
+* <del>Ustalić na jakie stanowiska potrzebujemy osób, ile ich ma być i do jakich projektów (Joasia) - wysłane maile na team z prośbą o aktualizację Matriksa pod kątem rekrutacyjnym; wysłane podsumowanie po aktualizacji Matriksa (będzie jeszcze jedno podsumowanie po standupie 30.01);</del> podsumowanie wysłane, błędy na każde stanowisko z osobna stworzone, zlinkowane z [http://bugs.aviary.pl/show_bug.cgi?id=4247 meta błędem do spraw związanych z rekrutacją]
+* Poprawić/zaktualizować [http://www.aviary.pl/wspolpraca/dolacz-do-nas/ ogłoszenia rekrutacyjne] - [http://bugs.aviary.pl/show_bug.cgi?id=4233 bug 4233] (Joasia)
+* Przenieść wszystko na serwery mozillowe - [http://bugs.aviary.pl/show_bug.cgi?id=4178 bug 4178] (Joasia)
+
+=== Priorytet 2 ===
+* Zająć się oceną ludzi w zespole - [http://bugs.aviary.pl/show_bug.cgi?id=3748 bug 3748] (Hubert) - Falka się tym zajmie
+* Lista obserwowanych wydarzeń - [http://bugs.aviary.pl/show_bug.cgi?id=3542 bug 3542] (Joasia)
+* Lista keywordów - [http://bugs.aviary.pl/show_bug.cgi?id=3543 bug 3543] (Joasia)
+* Info dla Falki do [http://bugs.aviary.pl/show_bug.cgi?id=3541 błędu 3541] (Joasia)
+* Zmienić tryb rekrutacji - [http://bugs.aviary.pl/show_bug.cgi?id=3109 błąd 3109] (Joasia)
+* <del>rozważyć zaproszenie gości na spotkanie - [http://bugs.aviary.pl/show_bug.cgi?id=3141 błąd 3141] (Hubert)</del> - zapraszamy gości na każde spotkanie
+* przypilnować rozwiązania starych bugów - [http://bugs.aviary.pl/show_bug.cgi?id=2454 błąd 2454] (Hubert) - zrobiłem przegląd, pingnąłem kilka osób (głównie Gandalfa)
+[[Kategoria:Board Meeting]]
