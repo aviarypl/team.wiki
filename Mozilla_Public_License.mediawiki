@@ -1,4 +1,4 @@
-Poniżej polskie tłumaczenie licencji MPL, przygotowane przez [http://mozillapl.org MozillaPL].
+Poniżej polskie tłumaczenie licencji MPL (Mozilla Public License), przygotowane przez [http://mozillapl.org MozillaPL].
 
 '''Uwaga''': tłumaczenie zostało stworzone jedynie dla wygody użytkowników. Wszelkie kwestie prawne rozstrzygane będą w odniesieniu do [http://www.mozilla.org/MPL/MPL-1.1.html angielskiego tekstu Licencji]. Niniejszy tekst nie jest licencją, a jedynie tłumaczeniem oryginału.
 
