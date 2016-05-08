@@ -1,10 +1,10 @@
 ## General
 
-[We](http://www.aviary.pl) are trying to continuously translate and review change by change.
+[We](http://www.aviary.pl) are trying to translate continuously and review translations change by change.
 
-We have learned over the years that using inferior tools (like [Pootle](https://en.wikipedia.org/wiki/Pootle) and [Pontoon](https://github.com/mozilla/pontoon)) focused on translation completeness and not quality is bad for us in the long term. That doesn't mean that everything must be done by hand but hiding valuable information from localizers (including translators hiding these from testers/qa) is considered harmful. Our main goal is to provide great localizations and it is a never ending process.
+We have learned over the years that using inferior tools (like [Pootle](https://en.wikipedia.org/wiki/Pootle) and [Pontoon](https://github.com/mozilla/pontoon)) focused on translation completeness and not quality is bad for us in the long term. That doesn't mean that everything must be done by hand but hiding valuable information from localizers (including translators hiding these from testers/QA) is considered harmful. Our main goal is to provide great localizations and it is a never-ending process.
 
-In order to simplify things for new contributors we use Github (because it doesn't limit us in the same time).  
+In order to simplify things for new contributors we use GitHub (because it doesn't limit us in the same time).  
 Reporting a bug, discussing and correcting it could be done solely via browser on github.com website.
 
 ### Resources
@@ -19,18 +19,18 @@ Reporting a bug, discussing and correcting it could be done solely via browser o
 * [community-poland](https://mail.mozilla.org/listinfo/community-poland) mailing list
 * [Aviary.pl IRC channel](irc://irc.mozilla.org/aviarypl)
 
-## Github
+## GitHub
 
-We are working mainly using Git and Github these days. Everything important should be mirrored under [our teams Github organization](https://github.com/aviarypl).
+We are working mainly using Git and GitHub these days. Everything important should be mirrored under [our teams GitHub organization](https://github.com/aviarypl).
 
 ### Getting started
 
-1. Login to [Github](https://github.com).
+1. Login to [GitHub](https://github.com).
 2. Find what you want to change in [our repositories](https://github.com/aviarypl).
 3. Add translation, fix an error or make some other change to the file by clicking _Edit this file_ pencil button in file header.
 4. Save your work with descriptive summary ([examples](https://github.com/aviarypl/mozilla-l10n-central-pl/commits)) by clicking _Propose file change_ button on the bottom.
 5. You can add more details about proposed change in just created pull request.
-6. That's it, just watch for [Github notifications](https://github.com/settings/notifications) in case someone would have questions about proposed change. 
+6. That's it, just watch for [GitHub notifications](https://github.com/settings/notifications) in case someone may have questions about proposed change. 
 
 #### Reporting bugs
 
@@ -42,19 +42,19 @@ Setup prototyped in [pull#84](https://github.com/aviarypl/mozilla-l10n-central-p
 
 1. Fork https://github.com/aviarypl/mozilla-l10n-central-pl
 2. Clone https://github.com/aviarypl/mozilla-l10n-central-pl
-3. Change push url from original repository to fork (`git remote set-url origin --push --add git@github.com:USER/mozilla-l10n-central-pl.git` replacing "USER" with your Github username) and enable fork overwriting (`git config remote.origin.push '+:'`).
+3. Change push URL from original repository to fork (`git remote set-url origin --push --add git@github.com:USER/mozilla-l10n-central-pl.git` replacing "USER" with your GitHub username) and enable fork overwriting (`git config remote.origin.push '+:'`).
 4. Make changes, push to fork.
-5. Create pull request, name it like "Continous integration pull request for @USER" (replacing "USER" with your Github username) and in the description add a link to this page.
+5. Create pull request, name it like "Continuous integration pull request for @USER" (replacing "USER" with your GitHub username) and in the description add a link to this page.
 6. Report that pull request to [stef](https://github.com/splewako).
 
 Since `git pull --rebase` should be used for getting changes by default (and `git pull --rebase && git push` for pushing), there shouldn't be any real differences (from contributor perspective) between writing directly to original repository and pushing to such persistent pull request.
 
 Advantages for integration: ability to wait for human resolution for changes that potentially break sync between Git and Mercurial (conflicting, unsynchronized, merges?) and much easier implementation.
 
-With setup as above (including `remote.origin.push = +:`) `git pull --rebase` will overwrite local changes if they were pushed to fork/pr. Such pull behavior may be surprising and with default forced pushes it may lead to data loss (if the changes from fork/pr were not integrated into main repository yet) but I'm not sure how likely it is and if this is really a problem (please report if it is).
+With setup as above (including `remote.origin.push = +:`) `git pull --rebase` will overwrite local changes if they were pushed to fork/PR. Such pull behavior may be surprising and with default forced pushes it may lead to data loss (if the changes from fork/PR were not integrated into main repository yet) but I'm not sure how likely it is and if this is really a problem (please report if it is).
 
 Possible next steps if this would real issue:
 
 * find out if it is happening with latest Git
 * find a way (config?) to prevent such pull from overwriting pushed changes
-* make data loss less likely by shortening the time between pushing the changes to fork/pr and pushing into main repo (up to 1h initially), possibly by subscribing to Github events
+* make data loss less likely by shortening the time between pushing the changes to fork/PR and pushing into main repo (up to 1h initially), possibly by subscribing to GitHub events
