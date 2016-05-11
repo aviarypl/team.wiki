@@ -2,7 +2,7 @@
 
 [We](http://www.aviary.pl) are trying to translate continuously and review translations change by change.
 
-We have learned over the years that using inferior tools (like [Pootle](https://en.wikipedia.org/wiki/Pootle) and [Pontoon](https://github.com/mozilla/pontoon)) focused on translation completeness and not quality is bad for us in the long term. That doesn't mean that everything must be done by hand but hiding valuable information from localizers (including translators hiding these from testers/QA) is considered harmful. Our main goal is to provide great localizations and it is a never-ending process.
+We have learned over the years that using bulk translation tools (like [Pootle](https://en.wikipedia.org/wiki/Pootle) and [Pontoon](https://github.com/mozilla/pontoon)) focused on completeness and not quality (like _100%_ as a goal) is bad for us in the long term. That doesn't mean that everything must be done by hand but hiding valuable information from localizers (including translators hiding these from testers/QA) is considered harmful. Our main goal is to provide great localizations and it is a never-ending process.
 
 In order to simplify things for new contributors we use GitHub (because it doesn't limit us in the same time).  
 Reporting a bug, discussing and correcting it could be done solely via browser on github.com website.
