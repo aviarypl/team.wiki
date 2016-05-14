@@ -20,6 +20,10 @@ This is a slightly more complicated, but allows you to start contributing right 
 
 You're done! We will discuss the change with you and then commit it to the official repositories.
 
+#### Web Translations
+
+By the way, there is always something to translate on our web pages, such as [Mozilla.org](https://www.mozilla.org). Go to the [Web Localization Dashboard](https://l10n.mozilla-community.org/webdashboard/?locale=pl) and click on one of the files to find out what needs to be translated. **Your translated file** on the right will link you to the file on GitHub. Just translate the string **below** the one starting with “;”. All the rest is the same as when translating Firefox or other software!
+
 ## Other Resources
 
 ### Transvision
