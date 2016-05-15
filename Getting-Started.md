@@ -1,5 +1,7 @@
 So you found a bug or want to translate something. There are two ways you can go from there: reporting an issue or submitting a pull request (PR). If you're not sure what to do, then just report it to us!
 
+    It's perfectly fine to talk to us in Polish!
+
 ## Reporting Bugs
 
 1. Log in to [GitHub](https://github.com). Create an account, if you don't have one yet.
