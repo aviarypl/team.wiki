@@ -1,1 +1,0 @@
-Patrz [[GWO:Klawiszologia]]
