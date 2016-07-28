@@ -16,7 +16,7 @@ That's it! Now you can wait for an answer from us.
 This is a slightly more complicated, but allows you to start contributing right away.
 
 1. Again, log in to [GitHub](https://github.com).
-2. Look for a string you want to change in [our repositories](https://github.com/aviarypl). For example, translations for Firefox reside in [mozilla-l10n-central-pl](https://github.com/aviarypl/mozilla-l10n-central-pl) under the **browser** directory.
+2. Look for a string you want to change in [our repositories](https://github.com/aviarypl). For example, translations for Firefox reside in [mozilla-l10n-pl](https://github.com/aviarypl/mozilla-l10n-pl) under the **browser** directory.
 3. Add a translation, fix an error or make some other change to a file by clicking **Edit this file** pencil button on the header.
 4. Save your work with a summary by clicking the **Propose file change** button at the bottom.
 
