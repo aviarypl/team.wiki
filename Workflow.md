@@ -28,7 +28,7 @@ We are working mainly using Git and GitHub these days. Everything important shou
 1. Login to [GitHub](https://github.com).
 2. Find what you want to change in [our repositories](https://github.com/aviarypl).
 3. Add translation, fix an error or make some other change to the file by clicking _Edit this file_ pencil button in file header.
-4. Save your work with descriptive summary ([examples](https://github.com/aviarypl/mozilla-l10n-central-pl/commits)) by clicking _Propose file change_ button on the bottom.
+4. Save your work with descriptive summary ([examples](https://github.com/aviarypl/mozilla-l10n-pl/commits)) by clicking _Propose file change_ button on the bottom.
 5. You can add more details about proposed change in just created pull request.
 6. That's it, just watch for [GitHub notifications](https://github.com/settings/notifications) in case someone may have questions about proposed change. 
 
@@ -38,11 +38,11 @@ If you are unsure about the change, you can always open an issue for the particu
 
 ### Continuous work
 
-Setup prototyped in [pull#84](https://github.com/aviarypl/mozilla-l10n-central-pl/pull/84) to avoid creating pull requests all the time and automate changes integration for maintainers.
+Setup prototyped in [pull#84](https://github.com/aviarypl/mozilla-l10n-pl/pull/84) to avoid creating pull requests all the time and automate changes integration for maintainers.
 
-1. Fork https://github.com/aviarypl/mozilla-l10n-central-pl
-2. Clone https://github.com/aviarypl/mozilla-l10n-central-pl
-3. Change push URL from original repository to fork (`git remote set-url origin --push --add git@github.com:USER/mozilla-l10n-central-pl.git` replacing "USER" with your GitHub username) and enable fork overwriting (`git config remote.origin.push '+:'`).
+1. Fork https://github.com/aviarypl/mozilla-l10n-pl
+2. Clone https://github.com/aviarypl/mozilla-l10n-pl
+3. Change push URL from original repository to fork (`git remote set-url origin --push --add git@github.com:USER/mozilla-l10n-pl.git` replacing "USER" with your GitHub username) and enable fork overwriting (`git config remote.origin.push '+:'`).
 4. Make changes, push to fork.
 5. Create pull request, name it like "Continuous integration pull request for @USER" (replacing "USER" with your GitHub username) and in the description add a link to this page.
 6. Report that pull request to [stef](https://github.com/splewako).
