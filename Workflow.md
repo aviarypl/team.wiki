@@ -38,13 +38,13 @@ If you are unsure about the change, you can always open an issue for the particu
 
 ### Continuous work
 
-Setup prototyped in [pull#84](https://github.com/aviarypl/mozilla-l10n-pl/pull/84) to avoid creating pull requests all the time and automate changes integration for maintainers.
+If you don't yet have direct write access to repository or don't want to use [Mercurial](https://www.mercurial-scm.org) (hg) and tools like [git-cinnabar](https://github.com/glandium/git-cinnabar) (offers a way to directly work on Mercurial repositories with Git), you can try the setup prototyped in [pull#84](https://github.com/aviarypl/mozilla-l10n-pl/pull/84) to avoid creating pull requests all the time and automate changes integration for maintainers.
 
 1. Fork https://github.com/aviarypl/mozilla-l10n-pl
 2. Clone https://github.com/aviarypl/mozilla-l10n-pl
 3. Change push URL from original repository to fork (`git remote set-url origin --push --add git@github.com:USER/mozilla-l10n-pl.git` replacing "USER" with your GitHub username) and enable fork overwriting (`git config remote.origin.push '+:'`).
 4. Make changes, push to fork.
-5. Create pull request, name it like "Continuous integration pull request for @USER" (replacing "USER" with your GitHub username) and in the description add a link to this page.
+5. Create pull request, name it like "Continuous integration pull request for @USER" (replacing "USER" with your GitHub username) and in the description add a link to this page. ([example](https://github.com/aviarypl/mozilla-l10n-pl/pull/104))
 6. Report that pull request to [stef](https://github.com/splewako).
 
 Since `git pull --rebase` should be used for getting changes by default (and `git pull --rebase && git push` for pushing), there shouldn't be any real differences (from contributor perspective) between writing directly to original repository and pushing to such persistent pull request.
