@@ -1,5 +1,7 @@
 So you found a bug or want to translate something. There are two ways you can go from there: reporting an issue or submitting a pull request (PR). If you're not sure what to do, then just report it to us!
 
+By the way, the [community-poland](https://mail.mozilla.org/listinfo/community-poland) mailing list is the go-to place to discuss anything related to Aviary.pl and Mozilla. Don't hesitate to introduce yourself there.
+
     It's perfectly fine to talk to us in Polish!
 
 ## Reporting Bugs
