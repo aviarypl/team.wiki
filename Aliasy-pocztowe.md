@@ -7,13 +7,13 @@
 
 * Zbigniew Braniecki
 
-## Wewnętrzna, non-public
+## non-public (wewnętrzna)
 
-Kolejność wedle panelu, w nawiasach domeny jeśli adres spoza Aviary.pl
+Kolejność wedle panelu, w nawiasach domeny jeśli adres spoza Aviary.pl.
 
 * Adrian Kalla
 * Marek Wawoczny
 * Piotr Drąg
-* Stanisław Małolepszy (mozilla.com)
 * Stefan Plewako (icloud.com)
+* Stanisław Małolepszy (mozilla.com)
 * Zbigniew Braniecki
