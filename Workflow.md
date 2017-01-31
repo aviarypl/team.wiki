@@ -14,8 +14,7 @@ Reporting a bug, discussing and correcting it could be done solely via browser o
   * or in individual repository issues
   * we tend to use English but in general use the same language when replying
     * creating issues or starting discussions in Polish is OK
-* https://transvision.mozfr.org
-  * http://wiki.aviary.pl/Strona_g%C5%82%C3%B3wna#S.C5.82owniki
+* [Search dictionaries and existing translations](https://github.com/aviarypl/team/wiki#s%C5%82owniki-i-tym-podobne)
 * [community-poland](https://mail.mozilla.org/listinfo/community-poland) mailing list
 * [Aviary.pl IRC channel](irc://irc.mozilla.org/aviarypl)
 
