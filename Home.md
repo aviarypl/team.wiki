@@ -8,7 +8,7 @@ Stare wiki zostało zarchiwizowane i jest dostępne pod adresem [attic.aviary.pl
 
 * https://pontoon.mozilla.org/machinery/ - wiele źródeł (ogólnie ale można dostać się do szczegółów jeśli źródłowa wyszukiwarka je udostępnia)
   * https://transvision.mozfr.org - tłumaczenia Mozilli
-  * https://www.microsoft.com/Language/en-US/Search.aspx - tłumaczenia Microsoftu
+  * https://www.microsoft.com/en-us/language/search - tłumaczenia Microsoftu
   * https://amagama-live.translatehouse.org - tłumaczenia FOSS (ale tak ogólnie, że nie wiadomo skąd)
 * https://web.archive.org/web/20120126105734/http://www.enigma.com.pl/slowniczek_pojec.html - słowniczek terminów kryptograficznych en-fr-pl
 
